@@ -1,0 +1,17 @@
+seed: 42
+model:
+  name: Qwen/Qwen2.5-1.5B-Instruct
+  revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+  dtype: float16
+  load_in_4bit: true
+sft_adapter: outputs/1.5b/sft
+data_dir: data/processed
+pool_limit: null
+samples_per_prompt: 4
+temperature: 1.0
+max_new_tokens: 128
+batch_size: 64
+n_pairs: 2000 # an upper bound: at most one pair per pool row
+eval_fraction: 0.1
+out_dir: data/prefs-1.5b
+result_dir: results-1.5b/prefs

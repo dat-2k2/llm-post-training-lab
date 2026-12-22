@@ -1,0 +1,15 @@
+seed: 42
+model:
+  name: Qwen/Qwen2.5-0.5B-Instruct
+  revision: 7ae557604adf67be50417f59c2c2f167def9a775
+  dtype: float32
+  load_in_4bit: false
+systems: # name: LoRA adapter, or null for the untouched base model
+  base: null
+  sft: outputs/smoke/sft
+  sft_dpo: outputs/smoke/dpo
+data_dir: data/processed
+limit: 4
+batch_size: 4
+max_new_tokens: 48
+result_dir: outputs/smoke/results/eval

@@ -1,0 +1,35 @@
+seed: 42
+model:
+  name: Qwen/Qwen2.5-0.5B-Instruct
+  revision: 7ae557604adf67be50417f59c2c2f167def9a775
+  dtype: float32
+  load_in_4bit: false
+sft_adapter: outputs/smoke/sft
+data:
+  train: outputs/smoke/prefs/train.jsonl
+  eval: outputs/smoke/prefs/eval.jsonl
+  train_limit: 8
+  eval_limit: 2
+train: # passed unchanged to trl.DPOConfig
+  num_train_epochs: 1
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 1
+  learning_rate: 0.00002
+  lr_scheduler_type: cosine
+  warmup_steps: 10
+  beta: 0.1
+  max_length: 1024
+  max_steps: 2
+  use_cpu: true
+  pad_to_multiple_of: 8
+  fp16: false
+  bf16: false
+  gradient_checkpointing: true
+  logging_steps: 1
+  eval_strategy: steps
+  eval_steps: 1
+  save_strategy: "no"
+max_minutes: 50
+adapter_dir: outputs/smoke/dpo
+result_dir: outputs/smoke/results/dpo

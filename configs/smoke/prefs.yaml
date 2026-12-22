@@ -1,0 +1,17 @@
+seed: 42
+model:
+  name: Qwen/Qwen2.5-0.5B-Instruct
+  revision: 7ae557604adf67be50417f59c2c2f167def9a775
+  dtype: float32
+  load_in_4bit: false
+sft_adapter: outputs/smoke/sft
+data_dir: data/processed
+pool_limit: 6
+samples_per_prompt: 2
+temperature: 1.0
+max_new_tokens: 48
+batch_size: 4
+n_pairs: 6
+eval_fraction: 0.34
+out_dir: outputs/smoke/prefs
+result_dir: outputs/smoke/results/prefs

@@ -1,0 +1,35 @@
+seed: 42
+model:
+  name: Qwen/Qwen2.5-1.5B-Instruct
+  revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+  dtype: float16 # 4-bit compute dtype
+  load_in_4bit: true
+data:
+  dir: data/processed
+  train_limit: null
+  eval_limit: 500
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+train: # passed unchanged to trl.SFTConfig
+  num_train_epochs: 1
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 2
+  learning_rate: 0.0002
+  lr_scheduler_type: cosine
+  warmup_steps: 20
+  max_length: 1024
+  pad_to_multiple_of: 8
+  fp16: true # T4 has no native bf16, and TRL would otherwise turn bf16 on
+  bf16: false
+  gradient_checkpointing: true
+  logging_steps: 10
+  eval_strategy: steps
+  eval_steps: 100
+  save_strategy: "no"
+max_minutes: 50
+adapter_dir: outputs/1.5b/sft
+result_dir: results-1.5b/sft
