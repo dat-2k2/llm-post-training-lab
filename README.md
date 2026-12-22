@@ -5,9 +5,8 @@
 A small, reproducible lab for post-training a small open LLM on one free GPU: supervised
 fine-tuning (SFT), then preference tuning (DPO), with Hugging Face [TRL](https://github.com/huggingface/trl).
 
-**Status: the GPU runs have not been done yet.** Every result below says `TODO` until a logged run
-exists. The pipeline itself has been run end to end on CPU for a few steps, which checks the
-wiring and says nothing about quality or speed.
+**Result of the first full run (one seed, one Kaggle T4):** SFT raised exact match from 0.3% to 58.0%.
+DPO on top of it did not help: exact match fell to 56.1%. Details are in [Results](#results).
 
 ## Goal
 
@@ -46,10 +45,11 @@ For linting and tests only, `uv sync` is enough and installs no torch.
    phone-verified account). The lab uses one of the two GPUs. Colab: choose a **T4** runtime.
 3. Run all cells. If you use a fork, change `REPO_URL` in the first cell.
 4. Download `lab-results.zip`, unzip it in the root of your clone, and run `uv run report`.
-5. Fill in the remaining `TODO`s in this README, then commit `results/` and `README.md`.
+5. Update the discussion in this README, then commit `results/` and `README.md`.
 
 Each training run stops at a 50-minute budget (`max_minutes`), and the log records whether it did.
-The budget covers training only, not downloads, pair generation, evaluation or judging.
+The budget covers training only. In the logged run the stages from SFT to the judge took about
+90 minutes in total, including 18 minutes to generate the DPO pairs. Setup comes on top.
 
 ## Commands
 
@@ -82,32 +82,32 @@ To check the wiring without a GPU, run `scripts/smoke.sh`, which took about 7 mi
 
 | System | Test rows | JSON valid | Schema valid | Intent acc. | Slot F1 | Exact match |
 | --- | --- | --- | --- | --- | --- | --- |
-| Base | TODO | TODO | TODO | TODO | TODO | TODO |
-| SFT | TODO | TODO | TODO | TODO | TODO | TODO |
-| SFT + DPO | TODO | TODO | TODO | TODO | TODO | TODO |
+| Base | 2974 | 79.5% | 41.5% | 18.3% | 5.2% | 0.3% (0.1 to 0.5) |
+| SFT | 2974 | 100.0% | 99.9% | 83.8% | 67.3% | 58.0% (56.3 to 59.8) |
+| SFT + DPO | 2974 | 100.0% | 99.8% | 82.9% | 66.8% | 56.1% (54.5 to 57.8) |
 
-Exact match, SFT + DPO minus SFT: TODO
+Exact match, SFT + DPO minus SFT: -1.9 points (paired bootstrap 95% CI -3.1 to -0.8). DPO fixed 114 rows and broke 171.
 
 ### LLM judge
 
 | System | Judged rows | Intent | Slots | Acceptable | Unparsed verdicts | Acceptable when exact match |
 | --- | --- | --- | --- | --- | --- | --- |
-| Base | TODO | TODO | TODO | TODO | TODO | TODO |
-| SFT | TODO | TODO | TODO | TODO | TODO | TODO |
-| SFT + DPO | TODO | TODO | TODO | TODO | TODO | TODO |
+| Base | 200 | 33.5% | 12.0% | 12.0% | 0 | 100.0% of 2 |
+| SFT | 200 | 83.0% | 71.5% | 74.5% | 0 | 100.0% of 105 |
+| SFT + DPO | 200 | 84.0% | 72.2% | 72.0% | 0 | 100.0% of 102 |
 
 ### Training runs
 
 | Run | Device | Train rows | Steps | Train minutes | Final eval loss | Commit |
 | --- | --- | --- | --- | --- | --- | --- |
-| SFT | TODO | TODO | TODO | TODO | TODO | TODO |
-| DPO | TODO | TODO | TODO | TODO | TODO | TODO |
+| SFT | Tesla T4 | 8000 | 500 of 500 | 24.8 | 0.1009 | 04992fa |
+| DPO | Tesla T4 | 1800 | 113 of 113 | 17.3 | 0.6759 | 04992fa |
 
-SFT loss curve: TODO
+![SFT loss curve](results/sft/loss.png)
 
-DPO loss curve: TODO
+![DPO loss curve](results/dpo/loss.png)
 
-Source of the rejected answers: TODO
+Source of the rejected answers (2000 pairs): 2000 `sft_model_sample`
 <!-- RESULTS:END -->
 
 **How to read the metrics**
@@ -127,7 +127,7 @@ Source of the rejected answers: TODO
 No human ranked anything. `chosen` is the dataset's gold label. `rejected` is a wrong answer:
 
 1. The SFT model samples 4 answers per row at temperature 1.0. The first wrong one is used.
-2. If that gives fewer than 2,000 pairs, rule-based corruptions of the gold label fill the gap:
+2. If that gives fewer than 2,000 pairs (it did not in the logged run), rule-based corruptions of the gold label fill the gap:
    wrong intent, missing slot, wrong slot name, cut-off span, or extra text around the JSON.
 
 Each pair stores its source, and the counts appear in the results above. "Wrong" means different
@@ -135,20 +135,45 @@ from the gold label, so some rejected answers may be reasonable alternatives.
 
 ## What worked and what did not
 
-TODO: fill in after the GPU runs. Suggested points:
+**Worked**
 
-- TODO: did DPO beat SFT? Use the paired interval; if it contains 0, the answer is "not shown".
-- TODO: which errors remain (compare `predictions.jsonl` between systems)?
-- TODO: do the judge and exact match rank the systems the same way?
-- TODO: did either run hit the time budget?
+- **SFT did almost all of the work.** Exact match went from 0.3% to 58.0% and slot F1 from 5.2% to
+  67.3%, with 24.8 minutes of training. Every SFT output on the test set was valid JSON.
+- **The time budget held.** Neither training run reached the 50-minute limit.
+
+**Did not work**
+
+- **DPO made the model slightly worse.** Exact match dropped by 1.9 points, and the paired interval
+  excludes 0. Slot recall rose a little (67.8% to 68.5%) but precision fell more (66.7% to 65.2%):
+  the model now adds more slots than it should (`metrics.json`).
+- **DPO learned little.** Eval loss only moved from 0.686 to 0.676 (0.693 means no change from
+  SFT). At the end, DPO had moved the model towards the chosen answer, compared with SFT, in 59.5% of
+  eval pairs (`results/dpo/log_history.json`).
+
+**Possible reasons, not tested**
+
+- The rejected answers are samples at temperature 1.0. Many may be mistakes that greedy decoding
+  would not make, so DPO had little to correct there.
+- Some gold labels are debatable, so some pairs may teach an arbitrary choice.
+- The DPO settings (learning rate, beta, one epoch) are untuned starting values.
+
+**Other observations**
+
+- The LLM judge agrees that SFT is far better than the base model. It finds 74.5% of SFT and 72.0% of
+  SFT + DPO answers acceptable, but 200 rows are too few to separate those two.
+- **The judge is not reliable row by row.** Many of the answers it accepts without an exact match are
+  harmless span differences (`jazz` for `nhạc jazz`). Others are plain errors: it accepted `alarm_set`
+  for `calendar_set`, and gave 0 for intent where the label was identical (`verdicts.jsonl`). Its last
+  table column shows only that it accepts correct answers, not that it catches wrong ones. Trust the
+  task metrics first.
 
 ## Limitations
 
 - One seed per run, so small differences between systems may be noise from training.
 - The hyperparameters are starting values. They were not tuned.
 - The base model is tested zero-shot. Few-shot prompting would be a stronger baseline.
-- DPO also sees about 1,800 rows that SFT did not. A gain could come from that extra data rather
-  than from the preference objective. An SFT run on the same rows would separate the two.
+- DPO also trains on 1,800 rows that SFT did not see. An SFT run on those rows is needed to tell
+  whether the extra data would have helped without the preference objective.
 - MASSIVE is translated from English and has label noise; exact match counts every
   disagreement with the label as an error.
 - The judge is from the same model family as the systems it grades, and it was not
@@ -157,6 +182,8 @@ TODO: fill in after the GPU runs. Suggested points:
 
 ## Next steps
 
+- Change the DPO setup, one thing at a time, and choose settings on dev rather than on test: build
+  pairs only from greedy mistakes, and try other values of learning rate and beta.
 - Repeat with 3 seeds and report the spread.
 - Add the two controls above: few-shot base, and SFT on the preference rows.
 - Run the 1.5B QLoRA configs: `scripts/run_all.sh configs/qwen1.5b-qlora` (logs go to `results-1.5b/`).

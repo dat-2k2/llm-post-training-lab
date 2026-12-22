@@ -1,0 +1,9 @@
+{
+  "n": 200,
+  "n_unparsed": 0,
+  "intent": 0.335,
+  "slots": 0.12,
+  "acceptable": 0.12,
+  "acceptable_when_exact_match": 1.0,
+  "n_exact_match": 2
+}

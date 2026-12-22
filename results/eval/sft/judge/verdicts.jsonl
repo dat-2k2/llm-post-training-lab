@@ -1,0 +1,200 @@
+{"id": "8", "verdict": {"intent": 0, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Slot value is correct but the slot name is not in Vietnamese, leading to a different intent label\", \"intent\": 0, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "63", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "150", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "261", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"The intent is different and not closely related.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "399", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "494", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"The answer has the correct intent but missing the slot for joke_type.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "533", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "635", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "712", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "726", "verdict": {"intent": 2, "slots": 0, "acceptable": 1}, "raw": "{\"reason\": \"The intent is correct but the slot name is wrong.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 1}"}
+{"id": "1042", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slots are incorrect and unrelated to the reference and request.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "1076", "verdict": {"intent": 0, "slots": 2, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different as it's about music settings rather than music dislikeness, and the slot name is correct but the intent is not matching the reference.\", \"intent\": 0, \"slots\": 2, \"acceptable\": 0}"}
+{"id": "1108", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "1372", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"The answer has the correct intent but missing slots.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "1423", "verdict": {"intent": 1, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are partly right.\", \"intent\": 1, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "1547", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "1617", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "1671", "verdict": {"intent": 2, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"intent is correct but slots are partly right, as 'music_genre' is invented\", \"intent\": 2, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "1675", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "1719", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Intent and slots are correct, but the time format is slightly different.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "1874", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are missing or incorrect.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "1933", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2113", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"slot value is incorrect\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "2163", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2225", "verdict": {"intent": 2, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"The song name is slightly different and the artist name is concatenated incorrectly.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "2264", "verdict": {"intent": 1, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Intent is different but slots are correct.\", \"intent\": 1, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2288", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2350", "verdict": {"intent": 1, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are partly right.\", \"intent\": 1, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "2434", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2472", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2480", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2573", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer correctly identifies the intent and includes the correct slots with the right information.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2678", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2709", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"intent is correct but slots have a typo in the genre\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "2717", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "2781", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Intent and slots match the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "3037", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "3077", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"Intent is correct, slots are partially right as the answer provides the missing slot value.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "3117", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"intent is correct but slots are partly right, as 'music_genre' is invented\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "3361", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"The date in the answer slightly differs from the reference but the intent and slot name are correct.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "3398", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "3447", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Every piece of information from the reference is present with the right slot name and no extra information is invented.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "3674", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "3725", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "3779", "verdict": {"intent": 2, "slots": 0, "acceptable": 1}, "raw": "{\"reason\": \"The intent is correct but the slot name is wrong.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 1}"}
+{"id": "3819", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and no slots provided\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "3829", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"The date slot is missing and the time slot has the wrong value.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "3852", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "3884", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "3907", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The slots are correctly identified and the intent matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "3980", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "4112", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "4232", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slots are incorrect and invented.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "4516", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "4692", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "4966", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "4992", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5014", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Slots are missing\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "5051", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5152", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"intent is the same but slots are incorrect\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "5158", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"The intent is correct but the slot name is wrong.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "5159", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5176", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5250", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5339", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer correctly identifies the intent and includes the correct slot name and information.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5365", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5468", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5475", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5614", "verdict": {"intent": 1, "slots": 0, "acceptable": 1}, "raw": "{\"reason\": \"The intent is different but related, and no slots are used.\", \"intent\": 1, \"slots\": 0, \"acceptable\": 1}"}
+{"id": "5640", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"The intent is wrong and no slots are present.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "5732", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"intent and slots are completely different from the reference, and the action is not related to the user's request.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "5757", "verdict": {"intent": 0, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Intent is different and slots are correct but labeled incorrectly.\", \"intent\": 0, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5823", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "5970", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "6178", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "6194", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "6220", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Different intent and no slots provided\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "6221", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slots are completely different from the reference.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "6227", "verdict": {"intent": 1, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are partly right.\", \"intent\": 1, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "6282", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "6288", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "6293", "verdict": {"intent": 1, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are partly right.\", \"intent\": 1, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "6325", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "6426", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slots are different from the reference and the answer invents a slot.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "6477", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are empty\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "6485", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "6708", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are invented.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "6764", "verdict": {"intent": 0, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Intent is different and slots are correct but under wrong intent.\", \"intent\": 0, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "6785", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "6923", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "7117", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "7292", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "7314", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "7596", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference with all correct slots and intent.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "7598", "verdict": {"intent": 2, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slot names are correct, but slot values are partially right with some errors.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "7916", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"The answer correctly identifies the intent and includes the correct time, but invents the event name.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "7981", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "8058", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "8388", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer correctly identifies the intent and includes the time slot with the right information.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "8449", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "8520", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "8525", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is the same but slots are under wrong intent.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "8553", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "8618", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "8767", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Intent and slots are correct, but 'event_name' is not a standard slot name in Vietnamese voice assistant requests.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "8857", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "8967", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"Intent and slots are correct, but the span boundaries for 'sinh nhật' are incorrect.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "8978", "verdict": {"intent": 1, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different as it's a query rather than setting an event, and slots are partly right but with wrong slot names.\", \"intent\": 1, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "8990", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "9030", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Intent and slots are correctly identified and the date is accurately represented.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "9110", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference with correct intent and slots.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "9330", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"The intent is different from the reference.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "9426", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and no slots provided.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "9519", "verdict": {"intent": 2, "slots": 0, "acceptable": 1}, "raw": "{\"reason\": \"intent is correct but slots are swapped\", \"intent\": 2, \"slots\": 0, \"acceptable\": 1}"}
+{"id": "9924", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "9961", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"Intent is correct but slots have a wrong slot name.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "9962", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "9966", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "10077", "verdict": {"intent": 2, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"The date slot is invented.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "10217", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Intent and slots match the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "10525", "verdict": {"intent": 2, "slots": 0, "acceptable": 1}, "raw": "{\"reason\": \"Intent is correct but slots are missing.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 1}"}
+{"id": "10645", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"Slot value for list_name is slightly off but the intent is correct.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "10655", "verdict": {"intent": 2, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slots are correct, but the slot value 'danh sách có tên thời gian tiệc tùng' is a repetition of the request instead of the actual slot value.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "10760", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The date slot value is slightly different but the intent and slots are correct.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "10772", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"Extra slot 'person' was invented.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "10825", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "10956", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slots are different from the reference and the answer is not acceptable.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "11157", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "11368", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"Intent is the same but slots are not exactly the same.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "11437", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "11529", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and no slots provided.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "11665", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"intent and slots are correct, but place_name is slightly off\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "11700", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Missing all slots\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "11839", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent does not match the reference and slots are not present.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "11875", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "11920", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12436", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12468", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12532", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12606", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Extra slot 'date' is invented and 'nha trang' is not a valid place name.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "12634", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Intent and slots are correctly identified and no new information is invented.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12717", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12724", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12802", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12814", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12963", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "12972", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "13083", "verdict": {"intent": 1, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"intent is different and slots are partly right\", \"intent\": 1, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "13154", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slots are different from the reference and the answer invents a new action.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "13177", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"intent is wrong, slots are invented\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "13255", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "13363", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are invented.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "13370", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference in intent and has no slots.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "13521", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are empty\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "13741", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Slot name mismatch, should be 'place_name' instead of 'currency_name'\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "13895", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "13908", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14029", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14053", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14170", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14189", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14268", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14342", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14368", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent is different and slots are invented.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "14437", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14475", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14481", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14690", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14891", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slots are different from the reference and the answer is not aligned with the request.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "14939", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "14973", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "15185", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Intent and slots are incorrect.\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "15197", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer correctly identifies the intent and media type, and adds the correct place name.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "15274", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "15276", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"The answer is missing the weather descriptor slot.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "15289", "verdict": {"intent": 0, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"Different intent and no slots provided\", \"intent\": 0, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "15305", "verdict": {"intent": 0, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Different intent as the reference\", \"intent\": 0, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "15348", "verdict": {"intent": 2, "slots": 1, "acceptable": 0}, "raw": "{\"reason\": \"The media_type slot value is incorrect.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 0}"}
+{"id": "15472", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"The answer is missing the slot 'business_name'\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "15518", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "15652", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"intent is correct but slots have wrong slot name\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "15736", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"The answer has an extra slot for business_name which is not in the reference.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "15785", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer correctly identifies the intent and adds the correct slot with the right value.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "15994", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16120", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16201", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16221", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"intent and slots are correct, but person slot value has a small difference in span boundaries\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16245", "verdict": {"intent": 2, "slots": 0, "acceptable": 0}, "raw": "{\"reason\": \"The slot name is incorrect.\", \"intent\": 2, \"slots\": 0, \"acceptable\": 0}"}
+{"id": "16276", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16314", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16385", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16624", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The business name is correctly extracted but the answer has a small difference in the span boundary.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16694", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"Intent is correct but slot name is wrong.\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "16701", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer correctly identifies the intent and slots, with the correct name in the slot.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16749", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "16989", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "17023", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer exactly matches the reference.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "17075", "verdict": {"intent": 2, "slots": 1, "acceptable": 1}, "raw": "{\"reason\": \"time slot has incorrect value\", \"intent\": 2, \"slots\": 1, \"acceptable\": 1}"}
+{"id": "17098", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"Small difference in span boundaries, but the information is correct.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}
+{"id": "17115", "verdict": {"intent": 2, "slots": 2, "acceptable": 1}, "raw": "{\"reason\": \"The answer matches the reference exactly.\", \"intent\": 2, \"slots\": 2, \"acceptable\": 1}"}

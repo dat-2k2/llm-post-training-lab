@@ -84,6 +84,7 @@ def test_report_uses_logged_predictions(tmp_path):
         "| SFT + DPO | 10 | 100.0% | 100.0% | 100.0% | 100.0% | 100.0% (100.0 to 100.0) |" in body
     )
     assert "minus SFT: +100.0 points" in body
+    assert "DPO fixed 10 rows and broke 0." in body
 
 
 def test_report_refuses_limited_runs(tmp_path):

@@ -1,0 +1,9 @@
+{
+  "pool_rows": 2904,
+  "pairs": 2000,
+  "train_pairs": 1800,
+  "eval_pairs": 200,
+  "rejected_sources": {
+    "sft_model_sample": 2000
+  }
+}

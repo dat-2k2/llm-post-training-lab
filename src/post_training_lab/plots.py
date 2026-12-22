@@ -21,7 +21,7 @@ def plot_history(history: list[dict], title: str, path: str | Path) -> None:
     if any("rewards/accuracies" in r for r in history):
         panels.append(
             (
-                "Share of pairs with chosen > rejected",
+                "Share of pairs moved towards chosen, vs SFT",
                 "rewards/accuracies",
                 "eval_rewards/accuracies",
             )

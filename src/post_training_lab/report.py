@@ -65,7 +65,8 @@ def metrics_section(results: Path) -> str:
         low, high = bootstrap_mean_ci(diff)
         lines.append(
             f"Exact match, SFT + DPO minus SFT: {100 * sum(diff) / len(diff):+.1f} points "
-            f"(paired bootstrap 95% CI {100 * low:+.1f} to {100 * high:+.1f})"
+            f"(paired bootstrap 95% CI {100 * low:+.1f} to {100 * high:+.1f}). "
+            f"DPO fixed {diff.count(1.0)} rows and broke {diff.count(-1.0)}."
         )
     return "\n".join(lines)
 

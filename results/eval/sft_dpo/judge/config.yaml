@@ -1,0 +1,12 @@
+seed: 42
+model:
+  name: Qwen/Qwen2.5-7B-Instruct
+  revision: a09a35458c702b33eeacc393d103063234e8bc28
+  dtype: float16
+  load_in_4bit: true
+rubric: judge/rubric.yaml
+systems: [base, sft, sft_dpo]
+n_samples: 200 # the same rows for every system
+batch_size: 8
+max_new_tokens: 200
+result_dir: results/eval

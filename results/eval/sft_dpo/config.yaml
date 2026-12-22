@@ -1,0 +1,15 @@
+seed: 42
+model:
+  name: Qwen/Qwen2.5-0.5B-Instruct
+  revision: 7ae557604adf67be50417f59c2c2f167def9a775
+  dtype: float16
+  load_in_4bit: false
+systems: # name: LoRA adapter, or null for the untouched base model
+  base: null
+  sft: outputs/sft
+  sft_dpo: outputs/dpo
+data_dir: data/processed
+limit: null # the full official test set; `report` refuses limited runs
+batch_size: 64
+max_new_tokens: 128
+result_dir: results/eval
