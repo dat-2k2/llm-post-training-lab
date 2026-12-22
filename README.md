@@ -1,5 +1,7 @@
 # llm-post-training-lab
 
+[![CI](https://github.com/dat-2k2/llm-post-training-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/dat-2k2/llm-post-training-lab/actions/workflows/ci.yml)
+
 A small, reproducible lab for post-training a small open LLM on one free GPU: supervised
 fine-tuning (SFT), then preference tuning (DPO), with Hugging Face [TRL](https://github.com/huggingface/trl).
 
@@ -42,7 +44,7 @@ For linting and tests only, `uv sync` is enough and installs no torch.
 1. Import [`notebooks/pipeline.ipynb`](notebooks/pipeline.ipynb).
 2. Kaggle: choose the **GPU T4 x2** accelerator and turn **Internet** on (this needs a
    phone-verified account). The lab uses one of the two GPUs. Colab: choose a **T4** runtime.
-3. Set `REPO_URL` in the first cell and run all cells.
+3. Run all cells. If you use a fork, change `REPO_URL` in the first cell.
 4. Download `lab-results.zip`, unzip it in the root of your clone, and run `uv run report`.
 5. Fill in the remaining `TODO`s in this README, then commit `results/` and `README.md`.
 
