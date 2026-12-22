@@ -1,3 +1,7 @@
+import os
+import subprocess
+import sys
+from importlib.util import find_spec
 from pathlib import Path
 
 import pytest
@@ -86,6 +90,17 @@ def test_report_refuses_limited_runs(tmp_path):
     fake_eval(tmp_path, "sft", [RIGHT], limit=1)
     with pytest.raises(ValueError, match="limited"):
         render(tmp_path)
+
+
+@pytest.mark.skipif(find_spec("matplotlib") is None, reason="needs the train extra")
+def test_plot_works_with_the_backend_a_notebook_exports(tmp_path):
+    code = (
+        "import sys; from post_training_lab.plots import plot_history; "
+        "plot_history([{'step': 1, 'loss': 1.0}, {'step': 1, 'eval_loss': 1.0}], 't', sys.argv[1])"
+    )
+    env = {**os.environ, "MPLBACKEND": "module://not_installed.backend_inline"}
+    subprocess.run([sys.executable, "-c", code, str(tmp_path / "loss.png")], env=env, check=True)
+    assert (tmp_path / "loss.png").stat().st_size > 0
 
 
 def test_splice_replaces_only_the_marked_block():

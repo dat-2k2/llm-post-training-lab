@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 
@@ -11,9 +12,9 @@ def series(history: list[dict], key: str) -> tuple[list[int], list[float]]:
 
 
 def plot_history(history: list[dict], title: str, path: str | Path) -> None:
-    import matplotlib
-
-    matplotlib.use("Agg")
+    # Notebooks export MPLBACKEND=module://matplotlib_inline..., which is not installed in this
+    # environment and makes `import matplotlib` itself fail. Set it before the import.
+    os.environ["MPLBACKEND"] = "Agg"
     import matplotlib.pyplot as plt
 
     panels = [("Loss", "loss", "eval_loss")]
